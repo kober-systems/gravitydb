@@ -56,7 +56,7 @@ where
     ));
   }
 
-  let mut writer = Writer::new_with_indent(Vec::new(), b' ', 2);
+  let mut writer = Writer::new_with_indent(Vec::new(), ' ', 2);
   writer.write_event(Event::Decl(BytesDecl::new("1.0", Some("UTF-8"), None)))?;
 
   let mut graphml_start = BytesStart::new("graphml");
