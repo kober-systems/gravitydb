@@ -25,7 +25,7 @@ thiserror = { workspace = true }
 mlua = { workspace = true, features = ["luau", "serialize", "macros"], optional = true }
 rustyline = { version = "19", features = ["derive"], optional = true }
 
-quick-xml = { version = "0.42", features = ["serialize"] }
+quick-xml = { version = "0.43", features = ["serialize"] }
 
 [features]
 lua = ["mlua", "rustyline" ]
